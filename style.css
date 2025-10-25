@@ -41,7 +41,7 @@ p {
 
 .section-title {
   font-size: 4rem;
-  font-family: 300;
+  font-family: "Montserrat", sans-serif; /* Fixed: '300' is not a valid font-family */
   color: black;
   margin-bottom: 10px;
   text-transform: uppercase;
@@ -101,8 +101,8 @@ p {
   transition: 0.3s ease background-color;
   background: rgba(255, 255, 255, 0.036);
   box-shadow: 0 8px 32px 0 rgba(78, 8, 8, 0.37);
-  backdrop-filter: blur( 5px );
-  border: 1px solid rgba( 255, 255, 255, 0.18 );
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 #header .nav-bar {
@@ -203,7 +203,6 @@ p {
   overflow-x: hidden;
   padding-right: 10px;
   transition: 0.3s ease left;
-  
 }
 
 #header .nav-list ul.active {
@@ -239,8 +238,8 @@ p {
   transform: translate(-50%, -50%) scale(1);
   letter-spacing: initial;
 }
-#header .nav-list ul li a{
-  transition: color .3s ease;
+#header .nav-list ul li a {
+  transition: color 0.3s ease;
 }
 #header .nav-list ul li:hover a {
   color: crimson;
@@ -326,7 +325,7 @@ p {
 }
 
 #hero h1:nth-child(3) {
-  animation: text-reveal-name 0.5s ease 1.5s forwards;
+  animation: text-reveal-name 0.5s ease forwards;
   animation-delay: 3s;
 }
 
@@ -777,15 +776,11 @@ p {
   font-size: 1.3rem;
 }
 
-
-
 /* Services Section */
 .services {
   text-align: center;
   padding: 60px 20px;
 }
-
-
 
 .service-item {
   border-radius: 10px;
@@ -823,16 +818,3 @@ p {
 .service-item:hover .icon img {
   transform: scale(1.1);
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
